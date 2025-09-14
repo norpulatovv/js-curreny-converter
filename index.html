@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Currency Converter</h2>
+      <input type="number" id="amount" placeholder="Enter amount" />
+
+      <div class="dropdowns">
+        <div class="select-box">
+          <label>From</label>
+          <div class="flag-box">
+            <!-- <img id="from-flag" src="https://flagsapi.com/AE/flat/64.png" /> -->
+            <select id="from-currency"></select>
+          </div>
+        </div>
+
+        <span class="swap">⇄</span>
+
+        <div class="select-box">
+          <label>To</label>
+          <div class="flag-box">
+            <!-- <img id="to-flag" src="https://flagsapi.com/AE/flat/64.png" /> -->
+            <select name="" id="select"></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="result" id="result">Resultat:</div>
+      <button id="convert">Get Exchange rate</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
